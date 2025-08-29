@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solar System Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="logo">Solar System <span>Explorer</span></header>
+
+  <div class="container">
+    <!-- Sidebar with orbit names -->
+    <aside class="sidebar">
+      <h2>Orbits</h2>
+      <ul>
+        <li onclick="showInfo('Mercury')">Mercury</li>
+        <li onclick="showInfo('Venus')">Venus</li>
+        <li onclick="showInfo('Earth')">Earth</li>
+        <li onclick="showInfo('Moon')">Moon</li>
+        <li onclick="showInfo('Mars')">Mars</li>
+        <li onclick="showInfo('Jupiter')">Jupiter</li>
+        <li onclick="showInfo('Saturn')">Saturn</li>
+        <li onclick="showInfo('Uranus')">Uranus</li>
+        <li onclick="showInfo('Neptune')">Neptune</li>
+      </ul>
+    </aside>
+
+    <!-- Main Solar System Scene -->
+    <main class="scene">
+      <div class="sun"></div>
+
+      <div class="orbit orbit-mercury">
+        <div class="planet mercury" title="Mercury"></div>
+      </div>
+      <div class="orbit orbit-venus">
+        <div class="planet venus" title="Venus"></div>
+      </div>
+      <div class="orbit orbit-earth">
+        <div class="planet earth" title="Earth"></div>
+        <div class="orbit orbit-moon">
+          <div class="moon" title="Moon"></div>
+        </div>
+      </div>
+      <div class="orbit orbit-mars">
+        <div class="planet mars" title="Mars"></div>
+      </div>
+      <div class="orbit orbit-jupiter">
+        <div class="planet jupiter" title="Jupiter"></div>
+      </div>
+      <div class="orbit orbit-saturn">
+        <div class="planet saturn" title="Saturn">
+          <div class="rings"></div>
+        </div>
+      </div>
+      <div class="orbit orbit-uranus">
+        <div class="planet uranus" title="Uranus"></div>
+      </div>
+      <div class="orbit orbit-neptune">
+        <div class="planet neptune" title="Neptune"></div>
+      </div>
+    </main>
+
+    <!-- Info Panel -->
+    <section class="panel">
+      <h1>Solar System Explorer</h1>
+      <p>Click any orbit name on the left to learn more.</p>
+      <div id="planet-info"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
